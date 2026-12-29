@@ -1,0 +1,11 @@
+# NEVER commit these: they contain private keys, master keys or customer data
+*.ucs
+*.ucs.sha256
+*.masterkey
+mk.txt
+*.key
+*.pem
+*.qkview
+check_*/
+ucs_edit/
+__pycache__/
